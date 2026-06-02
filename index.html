@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>With Love, For Donitaa 🌸</title>
+  <meta name="description" content="A romantic love letter in bloom — made with love, just for Donita." />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="With Love, For Donitaa 🌸" />
+  <meta property="og:description" content="A romantic love letter in bloom — made with love, just for Donitaa." />
+  <meta property="og:type" content="website" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Petit+Formal+Script&family=Jost:wght@200;300;400&display=swap" rel="stylesheet" />
+
+  <!-- Favicon -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌸</text></svg>" type="image/svg+xml">
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ===== INTRO SCENE ===== -->
+  <div id="intro-scene">
+    <canvas id="particle-canvas-intro"></canvas>
+    <div id="gift-wrapper">
+      <div id="gift-container" onclick="openGift()">
+        <div id="gift-box">
+          <div class="gift-lid">
+            <div class="ribbon-h"></div>
+            <div class="ribbon-v"></div>
+            <div class="bow">
+              <div class="bow-left"></div>
+              <div class="bow-right"></div>
+              <div class="bow-center"></div>
+            </div>
+          </div>
+          <div class="gift-body">
+            <div class="ribbon-body-h"></div>
+            <div class="ribbon-body-v"></div>
+          </div>
+        </div>
+        <p class="gift-hint" data-i18n="gift-hint">✨ tap to open donita ✨</p>
+      </div>
+      <div id="bloom-container"></div>
+    </div>
+    <div id="petal-rain-intro"></div>
+    <div id="intro-overlay"></div>
+  </div>
+
+  <!-- Fixed ambient layers -->
+  <canvas id="particle-canvas"></canvas>
+  <div id="falling-petals"></div>
+
+  <!-- ===== MAIN WEBSITE ===== -->
+  <div id="main-site" class="hidden">
+
+    <!-- ===== HERO ===== -->
+    <section id="hero">
+      <div class="hero-content">
+        <p class="hero-eyebrow" data-i18n="hero-eyebrow">a love letter in bloom</p>
+        <h1 class="hero-title">
+          <span class="line1" data-i18n="hero-line1">For You,</span>
+          <span class="line2 italic" data-i18n="hero-line2">My Donita</span>
+        </h1>
+        <p class="hero-sub" data-i18n="hero-sub">Every petal holds a whisper of how much you mean to me.</p>
+        <div class="hero-flowers">
+          <svg class="hero-flower" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+            <g class="flower-group">
+              <ellipse cx="50" cy="30" rx="12" ry="22" fill="rgba(255,182,193,0.85)" class="petal p1"/>
+              <ellipse cx="50" cy="30" rx="12" ry="22" fill="rgba(255,182,193,0.85)" class="petal p2" transform="rotate(60,50,50)"/>
+              <ellipse cx="50" cy="30" rx="12" ry="22" fill="rgba(255,182,193,0.85)" class="petal p3" transform="rotate(120,50,50)"/>
+              <ellipse cx="50" cy="30" rx="12" ry="22" fill="rgba(255,192,203,0.85)" class="petal p4" transform="rotate(180,50,50)"/>
+              <ellipse cx="50" cy="30" rx="12" ry="22" fill="rgba(255,192,203,0.85)" class="petal p5" transform="rotate(240,50,50)"/>
+              <ellipse cx="50" cy="30" rx="12" ry="22" fill="rgba(255,192,203,0.85)" class="petal p6" transform="rotate(300,50,50)"/>
+              <circle cx="50" cy="50" r="10" fill="rgba(255,220,180,0.95)"/>
+            </g>
+          </svg>
+        </div>
+        <a href="#message" class="scroll-btn">
+          <span data-i18n="scroll-btn">Scroll to discover</span>
+          <div class="scroll-arrow">↓</div>
+        </a>
+      </div>
+    </section>
+
+    <!-- ===== MESSAGE ===== -->
+    <section id="message">
+      <div class="section-inner">
+        <div class="message-card glass">
+          <div class="card-flowers-top">
+            <span class="inline-flower">🌸</span>
+            <span class="inline-flower delay1">🌺</span>
+            <span class="inline-flower delay2">🌸</span>
+          </div>
+          <p class="msg-label" data-i18n="msg-label">from my heart</p>
+          <h2 class="msg-title" data-i18n="msg-title">Donita, you are my<br/><em>wildest dream</em><br/>come true.</h2>
+          <p class="msg-body" data-i18n="msg-body-1">In a world full of ordinary moments, you are the extraordinary one. The way you laugh, the way you care, the way you simply exist — it fills every corner of my world with something I never knew I needed.</p>
+          <p class="msg-body" data-i18n="msg-body-2">These flowers are not enough. No words ever could be. But they carry every unspoken feeling I hold for you, pressed between their petals like tiny love letters waiting to be found.</p>
+          <div class="msg-signature" data-i18n="msg-signature">— Always yours 🌹</div>
+        </div>
+      </div>
+      <div class="section-petals">
+        <div class="s-petal sp1">🌸</div>
+        <div class="s-petal sp2">🌺</div>
+        <div class="s-petal sp3">🌼</div>
+        <div class="s-petal sp4">🌸</div>
+        <div class="s-petal sp5">🌷</div>
+      </div>
+    </section>
+
+    <!-- ===== REASONS ===== -->
+    <section id="reasons">
+      <div class="section-inner">
+        <p class="section-eyebrow" data-i18n="reasons-eyebrow">a thousand reasons why</p>
+        <h2 class="section-title" data-i18n="reasons-title">Why I Love You, <em>Donita</em></h2>
+        <div class="reasons-grid">
+          <div class="reason-card glass reveal-card">
+            <div class="reason-icon">🌹</div>
+            <h3 data-i18n="reason-1-title">Your Smile</h3>
+            <p data-i18n="reason-1-desc">It lights up every room and every corner of my heart simultaneously.</p>
+          </div>
+          <div class="reason-card glass reveal-card delay1">
+            <div class="reason-icon">💫</div>
+            <h3 data-i18n="reason-2-title">Your Soul</h3>
+            <p data-i18n="reason-2-desc">Rare, genuine, and more beautiful than any flower ever grown.</p>
+          </div>
+          <div class="reason-card glass reveal-card delay2">
+            <div class="reason-icon">🌸</div>
+            <h3 data-i18n="reason-3-title">Your Kindness</h3>
+            <p data-i18n="reason-3-desc">The way you love the world makes me want to be better every single day.</p>
+          </div>
+          <div class="reason-card glass reveal-card delay3">
+            <div class="reason-icon">✨</div>
+            <h3 data-i18n="reason-4-title">Your Laughter</h3>
+            <p data-i18n="reason-4-desc">The best sound in the universe. My favourite melody, always.</p>
+          </div>
+          <div class="reason-card glass reveal-card delay4">
+            <div class="reason-icon">🌺</div>
+            <h3 data-i18n="reason-5-title">Your Strength</h3>
+            <p data-i18n="reason-5-desc">You carry so much grace through everything. I admire you endlessly.</p>
+          </div>
+          <div class="reason-card glass reveal-card delay5">
+            <div class="reason-icon">💖</div>
+            <h3 data-i18n="reason-6-title">Simply You</h3>
+            <p data-i18n="reason-6-desc">Every version of you, every moment — you are more than enough.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== GARDEN ===== -->
+    <section id="garden">
+      <div class="garden-bg"></div>
+      <div class="section-inner">
+        <p class="section-eyebrow" data-i18n="garden-eyebrow">our secret garden</p>
+        <h2 class="section-title garden-title" data-i18n="garden-title">A Garden Grown<br/><em>Just For Donita</em></h2>
+        <div class="flower-garden">
+          <div class="garden-flower gf1"><div class="gf-bloom">🌹</div><div class="gf-stem"></div><div class="gf-tooltip glass"><strong data-i18n="flower-rose">Rose</strong><span data-i18n="flower-rose-meaning">Endless Love</span></div></div>
+          <div class="garden-flower gf2"><div class="gf-bloom">🌸</div><div class="gf-stem"></div><div class="gf-tooltip glass"><strong data-i18n="flower-cherry">Cherry Blossom</strong><span data-i18n="flower-cherry-meaning">Gentle Beauty</span></div></div>
+          <div class="garden-flower gf3"><div class="gf-bloom">🪷</div><div class="gf-stem"></div><div class="gf-tooltip glass"><strong data-i18n="flower-lotus">Lotus</strong><span data-i18n="flower-lotus-meaning">Pure Heart</span></div></div>
+          <div class="garden-flower gf4"><div class="gf-bloom">🌺</div><div class="gf-stem"></div><div class="gf-tooltip glass"><strong data-i18n="flower-hibiscus">Hibiscus</strong><span data-i18n="flower-hibiscus-meaning">Delicate Passion</span></div></div>
+          <div class="garden-flower gf5"><div class="gf-bloom">🌼</div><div class="gf-stem"></div><div class="gf-tooltip glass"><strong data-i18n="flower-daisy">Daisy</strong><span data-i18n="flower-daisy-meaning">True Devotion</span></div></div>
+          <div class="garden-flower gf6"><div class="gf-bloom">🌷</div><div class="gf-stem"></div><div class="gf-tooltip glass"><strong data-i18n="flower-tulip">Tulip</strong><span data-i18n="flower-tulip-meaning">Perfect Happiness</span></div></div>
+          <div class="garden-flower gf7"><div class="gf-bloom">🌻</div><div class="gf-stem"></div><div class="gf-tooltip glass"><strong data-i18n="flower-sunflower">Sunflower</strong><span data-i18n="flower-sunflower-meaning">Warmth & Joy</span></div></div>
+        </div>
+        <p class="garden-note" data-i18n="garden-note">✨ hover each flower to discover its meaning ✨</p>
+      </div>
+    </section>
+
+    <!-- ===== GALLERY / MEMORIES ===== -->
+    <section id="memories">
+      <div class="section-inner">
+        <p class="section-eyebrow" data-i18n="gallery-eyebrow">captured in time</p>
+        <h2 class="section-title" data-i18n="gallery-title">Donita's Beautiful<br/><em>Moments</em></h2>
+        <div class="gallery-grid">
+          <div class="gallery-card glass gc1">
+            <img src="images/Img 2jpeg.jpeg" alt="Dreamy rose bouquet" class="gallery-img" />
+            <div class="gallery-caption" data-i18n="gallery-c1">you</div>
+          </div>
+          <div class="gallery-card glass gc2">
+            <img src="images/Img 3.jpeg" alt="Sunset by the sea" class="gallery-img" />
+            <div class="gallery-caption" data-i18n="gallery-c2">are</div>
+          </div>
+          <div class="gallery-card glass gc3">
+            <img src="images/Img 5.jpeg" alt="Cherry blossom path" class="gallery-img" />
+            <div class="gallery-caption" data-i18n="gallery-c3">so</div>
+          </div>
+          <div class="gallery-card glass gc4">
+            <img src="images/Img 6.jpeg" alt="Starry flower meadow" class="gallery-img" />
+            <div class="gallery-caption" data-i18n="gallery-c4">beautiful</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== FINALE ===== -->
+    <section id="finale">
+      <canvas id="finale-canvas"></canvas>
+      <div class="finale-inner">
+        <div class="finale-flowers">
+          <span class="ff">🌸</span><span class="ff delay1">🌺</span><span class="ff delay2">🌹</span><span class="ff delay3">🌸</span><span class="ff delay4">🌷</span>
+        </div>
+        <p class="finale-eyebrow" data-i18n="finale-eyebrow">always & forever</p>
+        <h2 class="finale-title" data-i18n="finale-title">Donita, You Are Loved<br/><em>Beyond Words</em></h2>
+        <p class="finale-body" data-i18n="finale-body">No matter where life takes us, know that somewhere in the universe, there is a garden blooming with every feeling I have ever held for you. You deserve the world. You deserve all the flowers. You deserve everything.</p>
+        <div class="finale-heart"><div class="heart-pulse">💗</div></div>
+        <p class="finale-sig" data-i18n="finale-sig">Made with love, just for Donita 🌸</p>
+      </div>
+    </section>
+
+    <footer><p data-i18n="footer-text">🌸 crafted with love & petals 🌸</p></footer>
+  </div>
+
+  <!-- Language Toggle Button -->
+  <button id="lang-toggle-btn" class="lang-toggle-btn" aria-label="Switch Language">
+    <svg class="lang-icon" viewBox="0 0 24 24" width="14" height="14" fill="currentColor">
+      <path d="M12.87 15.07l-2.54-2.51.03-.03A17.52 17.52 0 0014.07 6H17V4h-7V2H8v2H1v1.99h11.17C11.5 7.92 10.44 9.75 9 11.35 8.07 10.32 7.3 9.19 6.69 8h-2c.73 1.63 1.73 3.17 2.98 4.56l-5.09 5.02L4 19l5-5 3.11 3.11.76-2.04zM18.5 10h-2L12 22h2l1.12-3h4.75L21 22h2l-4.5-12zm-2.62 7l1.62-4.33L19.12 17h-3.24z"/>
+    </svg>
+    <span class="lang-label">ID</span>
+  </button>
+
+  <!-- Music Trigger Button -->
+  <button id="music-trigger-btn" class="music-action-btn">
+    <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+      <path d="M12 3v10.55c-.59-.34-1.27-.55-2-.55-2.21 0-4 1.79-4 4s1.79 4 4 4 4-1.79 4-4V7h4V3h-6z"/>
+    </svg>
+  </button>
+
+  <!-- Expanded Music Player (Spotify-like) -->
+  <div id="music-player-expanded" class="music-player-expanded glass hidden">
+    <!-- Music Close Button -->
+    <button id="music-close-btn" class="music-action-btn hidden">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+        <path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/>
+      </svg>
+    </button>
+    <div class="expanded-cover">
+      <img src="images/Img 5.jpeg" alt="Music Cover" id="expanded-img" />
+    </div>
+    <div class="expanded-info">
+      <h3 class="expanded-title" id="expanded-title-text">Until I Found You</h3>
+      <p class="expanded-artist" id="expanded-artist-text">Stephen Sanchez</p>
+    </div>
+    <div class="expanded-progress">
+      <span id="current-time">0:00</span>
+      <input type="range" id="progress-bar" value="0" min="0" max="100" step="1">
+      <span id="duration-time">0:00</span>
+    </div>
+    <div class="expanded-controls">
+      <button id="prev-btn" class="control-btn" aria-label="Previous">
+        <svg viewBox="0 0 24 24"><path d="M6 6h2v12H6zm3.5 6l8.5 6V6z"/></svg>
+      </button>
+      <button id="expanded-play-pause-btn" class="expanded-play-pause-btn control-btn main-btn" aria-label="Play or Pause">
+        <svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+      </button>
+      <button id="next-btn" class="control-btn" aria-label="Next">
+        <svg viewBox="0 0 24 24"><path d="M6 18l8.5-6L6 6v12zM16 6v12h2V6h-2z"/></svg>
+      </button>
+    </div>
+    <div class="expanded-volume">
+      <svg class="volume-icon" viewBox="0 0 24 24"><path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02zM14 3.23v2.06c2.89.86 5 3.54 5 6.71s-2.11 5.85-5 6.71v2.06c4.01-.91 7-4.49 7-8.77s-2.99-7.86-7-8.77z"/></svg>
+      <input type="range" id="volume-slider" value="100" min="0" max="100" step="1">
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="js/particles.js"></script>
+  <script src="js/intro.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/audio-system.js"></script>
+  <script src="js/i18n.js"></script>
+</body>
+</html>

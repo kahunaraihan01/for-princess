@@ -28,7 +28,8 @@ html { scroll-behavior: smooth; overflow-x: hidden; max-width: 100%; }
 
 body {
   font-family: var(--ff-body);
-  background: var(--cream);
+  background: radial-gradient(ellipse at top, #2d0a1a 0%, #11050a 100%);
+  background-attachment: fixed;
   color: var(--text-dark);
   overflow-x: hidden;
 }
@@ -971,8 +972,7 @@ footer {
   .gallery-grid { grid-template-columns: 1fr; }
   .flower-garden { gap: 12px; }
   .gf-bloom { font-size: 2.5rem; }
-  #gift-box { width: 130px; height: 130px; }
-  .gift-lid { width: 146px; }
+  #gift-wrapper { transform: scale(0.85); }
   .reasons-grid { grid-template-columns: 1fr; }
   .finale-flowers { font-size: 2rem; gap: 10px; }
 }

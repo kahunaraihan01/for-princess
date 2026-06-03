@@ -142,10 +142,10 @@ const i18n = (() => {
       'finale-eyebrow': 'selalu & selamanya',
       'finale-title': 'Donita, Kamu Dicintai<br/><em>Melampaui Kata-kata</em>',
       'finale-body': 'Ke mana pun hidup membawa kita, ketahuilah bahwa di suatu tempat di alam semesta ini, ada taman yang bermekaran dengan setiap perasaan yang pernah kusimpan untukmu. Kamu pantas mendapatkan dunia. Kamu pantas mendapatkan semua bunga. Kamu pantas mendapatkan segalanya.',
-      'finale-sig': 'Dibuat dengan cinta, hanya untuk Donita 🌸',
+      'finale-sig': 'Dibuat dengan cinta, hanya untuk Donita, Selamat Atas Kelulusanmu Donitaaa 🤗🤗🌸',
 
       // Footer
-      'footer-text': '🌸 dirangkai dengan cinta & kelopak bunga 🌸',
+      'footer-text': '🌸Dari Kahuna, dirangkai dengan cinta & kelopak bunga untuk Donitaa 🌸',
     }
   };
 

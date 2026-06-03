@@ -71,10 +71,10 @@ const i18n = (() => {
       'finale-eyebrow': 'always & forever',
       'finale-title': 'Donita, You Are Loved<br/><em>Beyond Words</em>',
       'finale-body': 'No matter where life takes us, know that somewhere in the universe, there is a garden blooming with every feeling I have ever held for you. You deserve the world. You deserve all the flowers. You deserve everything.',
-      'finale-sig': 'Made with love, just for Donitaa 🌸',
+      'finale-sig': 'Made with love just for Donita, Happy Graduation Day Donitaaa 🤗🤗🌸',
 
       // Footer
-      'footer-text': '🌸 crafted with love & petals 🌸',
+      'footer-text': '🌸From Kahuna, crafted with love & petals for Donitaa🌸',
     },
 
     id: {

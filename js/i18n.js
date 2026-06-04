@@ -13,7 +13,7 @@ const i18n = (() => {
       // Hero
       'hero-eyebrow': 'a love letter in bloom',
       'hero-line1': 'For You,',
-      'hero-line2': 'My Donita',
+      'hero-line2': 'Donitaa',
       'hero-sub': 'Every petal holds a whisper of how much you mean to me.',
       'scroll-btn': 'Scroll to discover',
 
@@ -84,7 +84,7 @@ const i18n = (() => {
       // Hero
       'hero-eyebrow': 'surat cinta dalam mekar',
       'hero-line1': 'Untukmu,',
-      'hero-line2': 'Donitaa-ku',
+      'hero-line2': 'Donitaa',
       'hero-sub': 'Setiap kelopak menyimpan bisikan tentang betapa berartinya kamu bagiku.',
       'scroll-btn': 'Gulir untuk menemukan',
 
